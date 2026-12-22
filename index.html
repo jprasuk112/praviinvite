@@ -1,0 +1,1042 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Pravi Invite · Wedding Invitation Websites</title>
+  <meta name="description" content="We design wedding invitation websites with different styles, event-themed caricatures, RSVP, and full customisation. Call or WhatsApp +91 97547 10770." />
+  <meta name="theme-color" content="#FBF6EE" />
+  <meta property="og:title" content="Pravi Invite · Wedding Invitation Websites" />
+  <meta property="og:description" content="Beautiful wedding invitation websites, designed around your celebrations." />
+  <meta property="og:url" content="https://praviinvite.online" />
+  <link rel="canonical" href="https://praviinvite.online" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Montserrat:wght@300;400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ivory: #FBF6EE;
+      --cream: #F3EADF;
+      --paper: #FFFCF7;
+      --gold: #C4A36A;
+      --gold-deep: #8C6B38;
+      --ink: #3F342C;
+      --ink-soft: #6E6156;
+      --rose: #A85A62;
+      --wine: #5C2A32;
+      --sage: #7D8B74;
+      --line: rgba(196, 163, 106, .42);
+      --shadow: 0 24px 60px -28px rgba(63, 52, 44, .38);
+      --serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+      --script: "Pinyon Script", "Snell Roundhand", cursive;
+      --sans: "Montserrat", system-ui, -apple-system, "Segoe UI", sans-serif;
+      --header: 76px;
+      --ease: cubic-bezier(.22, .61, .36, 1);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--ivory);
+      font-family: var(--sans);
+      font-size: 15px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 80;
+      opacity: .45;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .28 0 0 0 0 .2 0 0 0 .06 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; }
+    button { font: inherit; }
+    .skip {
+      position: absolute;
+      left: 12px;
+      top: -48px;
+      background: var(--ink);
+      color: #fff;
+      padding: 8px 12px;
+      z-index: 100;
+    }
+    .skip:focus { top: 12px; }
+
+    .wrap {
+      width: min(1120px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      height: var(--header);
+      display: flex;
+      align-items: center;
+      backdrop-filter: blur(16px);
+      background: rgba(251, 246, 238, .86);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      border: 1px solid var(--gold);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: var(--gold-deep);
+      font-family: var(--serif);
+      font-size: 18px;
+      letter-spacing: .04em;
+    }
+    .brand-name {
+      font-family: var(--serif);
+      font-size: 24px;
+      letter-spacing: .04em;
+    }
+    .brand-name span {
+      display: block;
+      font-family: var(--sans);
+      font-size: 10px;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-size: 12px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+    }
+    .nav-links a:hover { color: var(--gold-deep); }
+    .nav-cta { display: flex; gap: 10px; }
+    .menu-btn {
+      display: none;
+      width: 44px;
+      height: 44px;
+      border: 1px solid var(--line);
+      background: transparent;
+      border-radius: 50%;
+      cursor: pointer;
+    }
+    .menu-btn span,
+    .menu-btn span::before,
+    .menu-btn span::after {
+      display: block;
+      width: 16px;
+      height: 1.5px;
+      background: var(--ink);
+      margin: 0 auto;
+      position: relative;
+    }
+    .menu-btn span::before,
+    .menu-btn span::after {
+      content: "";
+      position: absolute;
+      left: 0;
+    }
+    .menu-btn span::before { top: -5px; }
+    .menu-btn span::after { top: 5px; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 0 20px;
+      border-radius: 999px;
+      text-decoration: none;
+      border: 1px solid transparent;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      font-size: 11px;
+      font-weight: 500;
+      transition: transform .25s var(--ease), background .25s var(--ease), color .25s var(--ease);
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-gold {
+      background: var(--ink);
+      color: #FBF6EE;
+    }
+    .btn-gold:hover { background: #2d251f; }
+    .btn-line {
+      border-color: var(--gold);
+      color: var(--gold-deep);
+      background: transparent;
+    }
+    .btn-wa {
+      background: #1F8A4C;
+      color: #fff;
+    }
+    .btn-call {
+      background: var(--wine);
+      color: #fff;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      padding: 72px 0 88px;
+      overflow: hidden;
+    }
+    .hero::before,
+    .hero::after {
+      content: "";
+      position: absolute;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    .hero::before {
+      width: 520px;
+      height: 520px;
+      right: -180px;
+      top: -80px;
+    }
+    .hero::after {
+      width: 280px;
+      height: 280px;
+      left: -120px;
+      bottom: 20px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .eyebrow {
+      font-family: var(--script);
+      font-size: 42px;
+      color: var(--gold-deep);
+      margin: 0 0 8px;
+      line-height: 1;
+    }
+    h1, h2, h3 { font-family: var(--serif); font-weight: 500; margin: 0; }
+    h1 {
+      font-size: clamp(42px, 6vw, 72px);
+      line-height: .96;
+      letter-spacing: -.02em;
+    }
+    h1 em {
+      font-style: italic;
+      color: var(--wine);
+    }
+    .lead {
+      margin: 22px 0 0;
+      max-width: 34em;
+      color: var(--ink-soft);
+      font-size: 16px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 32px;
+    }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px 28px;
+      margin-top: 28px;
+      color: var(--ink-soft);
+      font-size: 12px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    .hero-art {
+      position: relative;
+      min-height: 520px;
+    }
+    .arch {
+      position: absolute;
+      inset: 18px 28px 0;
+      border: 1px solid var(--gold);
+      border-bottom: 0;
+      border-radius: 240px 240px 18px 18px;
+      background:
+        radial-gradient(circle at 50% 18%, rgba(196,163,106,.18), transparent 42%),
+        linear-gradient(#2a211c, #171310);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    .arch img {
+      position: absolute;
+      left: 50%;
+      bottom: 0;
+      transform: translateX(-50%);
+      height: 92%;
+      width: auto;
+      max-width: 92%;
+      object-fit: contain;
+    }
+    .float-card {
+      position: absolute;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+      padding: 14px 16px;
+      border-radius: 16px;
+    }
+    .float-card strong {
+      display: block;
+      font-family: var(--serif);
+      font-size: 20px;
+      font-weight: 500;
+    }
+    .float-card span {
+      font-size: 11px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+    }
+    .float-card.one { left: 0; top: 72px; }
+    .float-card.two { right: 0; bottom: 48px; }
+
+    /* Sections */
+    section { padding: 88px 0; }
+    .section-head {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 48px;
+    }
+    .kicker {
+      margin: 0 0 10px;
+      font-size: 11px;
+      letter-spacing: .24em;
+      text-transform: uppercase;
+      color: var(--gold-deep);
+    }
+    h2 {
+      font-size: clamp(34px, 4.5vw, 52px);
+      line-height: 1.05;
+    }
+    .section-head p {
+      margin: 14px 0 0;
+      color: var(--ink-soft);
+    }
+
+    .usp-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+    .usp {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 28px 22px 26px;
+      min-height: 250px;
+      box-shadow: 0 10px 30px -24px rgba(63,52,44,.4);
+    }
+    .usp-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--gold);
+      color: var(--gold-deep);
+      margin-bottom: 18px;
+    }
+    .usp h3 { font-size: 26px; margin-bottom: 8px; }
+    .usp p { margin: 0; color: var(--ink-soft); font-size: 14px; }
+
+    .designs { background: linear-gradient(180deg, transparent, rgba(243,234,223,.7), transparent); }
+    .design-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+    .design-card {
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 22px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 18px;
+      text-decoration: none;
+      box-shadow: var(--shadow);
+      transition: transform .3s var(--ease);
+    }
+    .design-card:hover { transform: translateY(-4px); }
+    .preview {
+      border-radius: 16px;
+      min-height: 230px;
+      position: relative;
+      overflow: hidden;
+      background: #F7F0E4;
+      border: 1px solid rgba(196,163,106,.3);
+    }
+    .preview .env {
+      position: absolute;
+      left: 50%;
+      top: 54%;
+      width: 108px;
+      height: 74px;
+      transform: translate(-50%, -50%);
+      background: #F4E8D4;
+      border-radius: 4px;
+      box-shadow: 0 10px 20px rgba(63,52,44,.12);
+    }
+    .preview .env::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, transparent 49%, #E7D3B4 50%), linear-gradient(225deg, transparent 49%, #E7D3B4 50%);
+    }
+    .preview .seal {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      transform: translate(-50%, -50%);
+      background: #A85A62;
+      color: #fff;
+      font-size: 9px;
+      display: grid;
+      place-items: center;
+      letter-spacing: .04em;
+    }
+    .preview.harmony { background: linear-gradient(#F8F1E4, #EFE4D2); }
+    .preview.celebration { background: linear-gradient(#F4EFE4, #E7DCC8); }
+    .preview.everafter { background: linear-gradient(#FBF7F0, #EDE3D4); }
+    .preview .label {
+      position: absolute;
+      left: 12px;
+      top: 12px;
+      font-size: 10px;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--gold-deep);
+    }
+    .design-card h3 { font-size: 32px; }
+    .design-card p { color: var(--ink-soft); margin: 8px 0 14px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip {
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 11px;
+      color: var(--ink-soft);
+    }
+    .view-link {
+      display: inline-block;
+      margin-top: 16px;
+      font-size: 11px;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--wine);
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+    .shot {
+      background: #161210;
+      border-radius: 22px;
+      overflow: hidden;
+      border: 1px solid rgba(196,163,106,.28);
+      min-height: 280px;
+      position: relative;
+    }
+    .shot img {
+      width: 100%;
+      height: 320px;
+      object-fit: contain;
+      object-position: bottom center;
+    }
+    .shot figcaption {
+      position: absolute;
+      left: 12px;
+      right: 12px;
+      bottom: 12px;
+      background: rgba(251,246,238,.92);
+      border-radius: 12px;
+      padding: 8px 12px;
+      font-family: var(--serif);
+      font-size: 20px;
+    }
+    .shot figcaption span {
+      display: block;
+      font-family: var(--sans);
+      font-size: 11px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 42px;
+      align-items: center;
+    }
+    .panel {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+    }
+    .rsvp-mock label {
+      display: block;
+      font-size: 11px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+      margin: 14px 0 6px;
+    }
+    .rsvp-mock .fake {
+      height: 42px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: #fff;
+    }
+    .attend {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .attend div {
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px;
+      text-align: center;
+      font-size: 13px;
+    }
+    .attend .yes { background: #F4E8D4; border-color: var(--gold); }
+    .feature-list {
+      list-style: none;
+      padding: 0;
+      margin: 22px 0 0;
+    }
+    .feature-list li {
+      padding: 12px 0;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      gap: 12px;
+    }
+    .feature-list li::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      margin-top: 8px;
+      border-radius: 50%;
+      background: var(--gold);
+      flex: 0 0 auto;
+    }
+
+    .custom-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .custom-item {
+      padding: 24px;
+      border-radius: 20px;
+      background: rgba(255,252,247,.8);
+      border: 1px solid var(--line);
+    }
+    .custom-item h3 { font-size: 24px; margin-bottom: 8px; }
+    .custom-item p { margin: 0; color: var(--ink-soft); font-size: 14px; }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      counter-reset: step;
+    }
+    .step {
+      padding: 24px 20px;
+      border-top: 1px solid var(--gold);
+    }
+    .step::before {
+      counter-increment: step;
+      content: "0" counter(step);
+      display: block;
+      font-family: var(--serif);
+      font-size: 28px;
+      color: var(--gold-deep);
+      margin-bottom: 10px;
+    }
+    .step h3 { font-size: 24px; margin-bottom: 8px; }
+    .step p { margin: 0; color: var(--ink-soft); font-size: 14px; }
+
+    .contact {
+      padding-bottom: 110px;
+    }
+    .contact-card {
+      background:
+        radial-gradient(circle at 80% 10%, rgba(196,163,106,.22), transparent 30%),
+        linear-gradient(160deg, #3A2724, #241816 60%, #1A1210);
+      color: #FBF6EE;
+      border-radius: 32px;
+      padding: 56px 48px;
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 36px;
+      box-shadow: var(--shadow);
+    }
+    .contact-card h2 { color: #FBF6EE; }
+    .contact-card p { color: rgba(251,246,238,.78); }
+    .phone {
+      font-family: var(--serif);
+      font-size: clamp(32px, 4vw, 48px);
+      letter-spacing: .04em;
+      margin: 18px 0 8px;
+    }
+    .contact-actions {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 12px;
+    }
+    .contact-actions .btn { min-height: 54px; font-size: 12px; }
+
+    footer {
+      padding: 28px 0 40px;
+      color: var(--ink-soft);
+      font-size: 13px;
+      text-align: center;
+    }
+
+    .float-wa {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 60;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: #1F8A4C;
+      color: #fff;
+      display: grid;
+      place-items: center;
+      text-decoration: none;
+      box-shadow: 0 12px 30px rgba(31,138,76,.35);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      animation: rise .8s var(--ease) forwards;
+    }
+    .reveal:nth-child(2) { animation-delay: .08s; }
+    .reveal:nth-child(3) { animation-delay: .16s; }
+    .reveal:nth-child(4) { animation-delay: .24s; }
+    @keyframes rise {
+      to { opacity: 1; transform: none; }
+    }
+
+    @media (max-width: 980px) {
+      .hero-grid,
+      .split,
+      .contact-card,
+      .design-card,
+      .design-grid { grid-template-columns: 1fr; }
+      .usp-grid,
+      .gallery,
+      .steps,
+      .custom-grid { grid-template-columns: 1fr 1fr; }
+      .hero-art { min-height: 460px; }
+      .nav-links, .nav-cta { display: none; }
+      .menu-btn { display: grid; place-items: center; }
+      .nav-links.open {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: var(--header);
+        left: 0;
+        right: 0;
+        background: var(--ivory);
+        padding: 18px 20px 24px;
+        border-bottom: 1px solid var(--line);
+        gap: 16px;
+      }
+    }
+    @media (max-width: 640px) {
+      .wrap { width: min(1120px, calc(100% - 28px)); }
+      .hero { padding-top: 42px; }
+      .usp-grid,
+      .gallery,
+      .steps,
+      .custom-grid { grid-template-columns: 1fr; }
+      .contact-card { padding: 36px 22px; }
+      .float-card.one, .float-card.two { display: none; }
+      h1 { font-size: 44px; }
+      .shot img { height: 280px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal { animation: none; opacity: 1; transform: none; }
+      .btn:hover, .design-card:hover { transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="#top" aria-label="Pravi Invite home">
+        <span class="brand-mark">PI</span>
+        <span class="brand-name">Pravi Invite<span>Wedding websites</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#designs">Designs</a></li>
+        <li><a href="#caricatures">Caricatures</a></li>
+        <li><a href="#rsvp">RSVP</a></li>
+        <li><a href="#custom">Customisation</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a class="btn btn-line" href="tel:+919754710770">Call</a>
+        <a class="btn btn-gold" href="https://wa.me/919754710770" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow reveal">For your forever</p>
+          <h1 class="reveal">We design websites for your <em>wedding invitation</em></h1>
+          <p class="lead reveal">Pravi Invite creates elegant invitation websites for Indian weddings. Choose a design, add caricatures for every celebration, collect RSVPs, and customise every detail around your family, events, and style.</p>
+          <div class="hero-actions reveal">
+            <a class="btn btn-gold" href="https://wa.me/919754710770?text=Hi%2C%20I%20would%20like%20a%20wedding%20invitation%20website" target="_blank" rel="noopener">WhatsApp us</a>
+            <a class="btn btn-line" href="#designs">View designs</a>
+          </div>
+          <div class="hero-meta reveal">
+            <span>Multiple website designs</span>
+            <span>Event-themed caricatures</span>
+            <span>RSVP included</span>
+          </div>
+        </div>
+        <div class="hero-art reveal">
+          <div class="arch">
+            <img src="images/main-removebg-preview.png" alt="Illustrated bride and groom in wedding attire" />
+          </div>
+          <div class="float-card one">
+            <strong>Open Invitation</strong>
+            <span>A sealed first impression</span>
+          </div>
+          <div class="float-card two">
+            <strong>Guest RSVP</strong>
+            <span>Replies in one place</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="usps">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Why families choose us</p>
+          <h2>An invitation website, made to feel personal</h2>
+          <p>From the first envelope animation to the last RSVP, every page is designed around your wedding.</p>
+        </div>
+        <div class="usp-grid">
+          <article class="usp reveal">
+            <div class="usp-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v16"/></svg>
+            </div>
+            <h3>Different designs</h3>
+            <p>Wedding websites in different types and designs, from a full multi-day celebration to a graceful wedding-day invitation.</p>
+          </article>
+          <article class="usp reveal">
+            <div class="usp-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="3.2"/><path d="M5 19c1.4-3.2 3.8-4.8 7-4.8S17.6 15.8 19 19"/></svg>
+            </div>
+            <h3>Event caricatures</h3>
+            <p>Caricatures created as per event themes, with outfits and styling for Haldi, Mehndi, Sangeet, Reception, and more.</p>
+          </article>
+          <article class="usp reveal">
+            <div class="usp-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>
+            </div>
+            <h3>RSVP</h3>
+            <p>Guests can confirm attendance, share the number of attendees, and leave a note for the couple, all from the invitation.</p>
+          </article>
+          <article class="usp reveal">
+            <div class="usp-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="8"/></svg>
+            </div>
+            <h3>Customisation</h3>
+            <p>Customisation as per your requirements: names, events, venues, colours, music, language, and family details.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="designs" id="designs">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Invitation websites</p>
+          <h2>Different types and designs</h2>
+          <p>Each website opens like a keepsake invitation, then guides guests through your celebrations, venues, countdown, and RSVP.</p>
+        </div>
+        <div class="design-grid">
+          <a class="design-card reveal" href="https://prasuk.praviinvite.online/cherished/" target="_blank" rel="noopener">
+            <div class="preview cherished">
+              <span class="label">Full celebration</span>
+              <div class="env"><span class="seal">PL</span></div>
+            </div>
+            <div>
+              <h3>Cherished</h3>
+              <p>A complete multi-day invitation, from Mehndi through the sacred pheras. Ideal when every ritual deserves its own page.</p>
+              <div class="chips">
+                <span class="chip">Mehndi to Phere</span>
+                <span class="chip">3-day flow</span>
+                <span class="chip">RSVP</span>
+              </div>
+              <span class="view-link">View live design</span>
+            </div>
+          </a>
+          <a class="design-card reveal" href="https://prasuk.praviinvite.online/celebration/" target="_blank" rel="noopener">
+            <div class="preview celebration">
+              <span class="label">Ceremony edit</span>
+              <div class="env"><span class="seal">PL</span></div>
+            </div>
+            <div>
+              <h3>Celebration</h3>
+              <p>Begins with blessings and carries guests through Haldi, Sangeet, Baraat, Reception, and Phere in one graceful sequence.</p>
+              <div class="chips">
+                <span class="chip">Dev Darshan onward</span>
+                <span class="chip">Ritual-led</span>
+                <span class="chip">Maps</span>
+              </div>
+              <span class="view-link">View live design</span>
+            </div>
+          </a>
+          <a class="design-card reveal" href="https://prasuk.praviinvite.online/harmony/" target="_blank" rel="noopener">
+            <div class="preview harmony">
+              <span class="label">Two-day wedding</span>
+              <div class="env"><span class="seal">PL</span></div>
+            </div>
+            <div>
+              <h3>Harmony</h3>
+              <p>A refined invitation for Sangeet, Baraat, Reception, and Phere. Warm, musical, and easy for guests to follow.</p>
+              <div class="chips">
+                <span class="chip">Sangeet to Phere</span>
+                <span class="chip">Countdown</span>
+                <span class="chip">RSVP</span>
+              </div>
+              <span class="view-link">View live design</span>
+            </div>
+          </a>
+          <a class="design-card reveal" href="https://prasuk.praviinvite.online/everafter/" target="_blank" rel="noopener">
+            <div class="preview everafter">
+              <span class="label">Wedding day</span>
+              <div class="env"><span class="seal">PL</span></div>
+            </div>
+            <div>
+              <h3>Ever After</h3>
+              <p>A shorter, elegant website for the wedding day itself, with Baraat, Reception, venues, and a kind RSVP.</p>
+              <div class="chips">
+                <span class="chip">Baraat &amp; Reception</span>
+                <span class="chip">Minimal flow</span>
+                <span class="chip">Directions</span>
+              </div>
+              <span class="view-link">View live design</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="caricatures">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Illustrated with care</p>
+          <h2>Caricatures as per event themes</h2>
+          <p>The couple is illustrated in outfits that match each celebration, so Haldi feels like Haldi and Reception feels like Reception.</p>
+        </div>
+        <div class="gallery">
+          <figure class="shot reveal">
+            <img src="images/halldi-removebg-preview.png" alt="Couple caricature in powder blue Haldi attire" />
+            <figcaption>Haldi<span>Theme-led outfits</span></figcaption>
+          </figure>
+          <figure class="shot reveal">
+            <img src="images/sangeet-removebg-preview.png" alt="Couple caricature dancing in Sangeet attire" />
+            <figcaption>Sangeet<span>Festive evening look</span></figcaption>
+          </figure>
+          <figure class="shot reveal">
+            <img src="images/reception-removebg-preview.png" alt="Couple caricature in reception attire" />
+            <figcaption>Reception<span>Formal celebration</span></figcaption>
+          </figure>
+          <figure class="shot reveal">
+            <img src="images/main-removebg-preview.png" alt="Couple caricature in wedding ceremony attire" />
+            <figcaption>Wedding<span>Ceremony portraits</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="rsvp">
+      <div class="wrap split">
+        <div>
+          <p class="kicker">Guest replies</p>
+          <h2>RSVP, made simple for every family</h2>
+          <p class="lead">Your invitation website can collect replies without asking guests to fill a separate form elsewhere. Each guest can accept or decline, mention how many people will attend, and write a personal note.</p>
+          <ul class="feature-list">
+            <li>Personal greeting with the guest’s name</li>
+            <li>Attendance, guest count, and a message for the couple</li>
+            <li>Countdown, venue directions, and event schedule on the same website</li>
+            <li>Background music that begins when the invitation is opened</li>
+          </ul>
+        </div>
+        <div class="panel rsvp-mock" aria-hidden="true">
+          <p class="kicker">Kindly respond</p>
+          <h3>Will you be joining us?</h3>
+          <label>Your name</label>
+          <div class="fake"></div>
+          <label>Mobile number</label>
+          <div class="fake"></div>
+          <div class="attend">
+            <div class="yes">Joyfully accepts</div>
+            <div>Regretfully declines</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="custom">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Made around you</p>
+          <h2>Customisation as per your requirements</h2>
+          <p>Share your events, venues, family names, and preferences. We shape the website around your wedding.</p>
+        </div>
+        <div class="custom-grid">
+          <article class="custom-item reveal">
+            <h3>Your celebrations</h3>
+            <p>Include Mehndi, Haldi, Sangeet, Baraat, Reception, Phere, or any custom event your family is hosting.</p>
+          </article>
+          <article class="custom-item reveal">
+            <h3>Your details</h3>
+            <p>Couple names, parents’ names, dates, dress themes, venue maps, and contact numbers for guest assistance.</p>
+          </article>
+          <article class="custom-item reveal">
+            <h3>Your style</h3>
+            <p>Choose the website type, caricature looks, colours, music, and wording so the invitation feels like your family.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="process">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">How it begins</p>
+          <h2>From first conversation to a live invitation</h2>
+        </div>
+        <div class="steps">
+          <article class="step reveal">
+            <h3>Share your wedding</h3>
+            <p>Tell us the dates, events, venues, and the feeling you want guests to have.</p>
+          </article>
+          <article class="step reveal">
+            <h3>Choose a design</h3>
+            <p>Pick a website type and design, then we customise it for your celebrations.</p>
+          </article>
+          <article class="step reveal">
+            <h3>Add caricatures</h3>
+            <p>We create event-themed caricatures and place them through the invitation.</p>
+          </article>
+          <article class="step reveal">
+            <h3>Invite your guests</h3>
+            <p>Share the website link, collect RSVPs, and keep every detail in one place.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="contact-card">
+          <div>
+            <p class="kicker" style="color:#C4A36A">Let’s design yours</p>
+            <h2>Call or WhatsApp to begin your invitation website</h2>
+            <p>Tell us about your wedding, and we will help you choose a design, caricatures, RSVP, and the custom details your guests will need.</p>
+            <div class="phone">+91 97547 10770</div>
+            <p>Available for a call or a WhatsApp message.</p>
+          </div>
+          <div class="contact-actions">
+            <a class="btn btn-call" href="tel:+919754710770">Call +91 97547 10770</a>
+            <a class="btn btn-wa" href="https://wa.me/919754710770?text=Hi%2C%20I%20would%20like%20a%20wedding%20invitation%20website" target="_blank" rel="noopener">WhatsApp +91 97547 10770</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      Pravi Invite · Wedding invitation websites · praviinvite.online
+    </div>
+  </footer>
+
+  <a class="float-wa" href="https://wa.me/919754710770" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 11.9A8 8 0 0 1 6.3 18.3L4 19l.8-2.2A8 8 0 1 1 20 11.9Zm-8 6.3a6.3 6.3 0 0 0 3.2-.9l.2-.1 2.1.6-.6-2 .1-.2A6.3 6.3 0 1 0 12 18.2Zm3.5-4.7c-.2-.1-1.1-.6-1.3-.6s-.3-.1-.5.1-.5.6-.7.8-.3.2-.5.1a5.2 5.2 0 0 1-1.5-1 5.7 5.7 0 0 1-1-1.3c-.1-.2 0-.3.1-.4l.4-.4.1-.3c0-.1 0-.2 0-.3s-.5-1.2-.7-1.6-.4-.4-.5-.4h-.4c-.1 0-.3.1-.5.3s-.6.6-.6 1.5.6 1.7.7 1.8a6.7 6.7 0 0 0 2.6 2.4c1.5.6 1.5.4 1.8.4s.9-.4 1-.7.1-.6.1-.7 0-.2-.2-.3Z"/></svg>
+  </a>
+
+  <script>
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+    menuBtn.addEventListener("click", () => {
+      const open = navLinks.classList.toggle("open");
+      menuBtn.setAttribute("aria-expanded", String(open));
+      menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    });
+    navLinks.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuBtn.setAttribute("aria-expanded", "false");
+        menuBtn.setAttribute("aria-label", "Open menu");
+      });
+    });
+  </script>
+</body>
+</html>

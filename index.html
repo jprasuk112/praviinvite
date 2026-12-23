@@ -387,11 +387,8 @@
       border: 1px solid var(--line);
       border-radius: 24px;
       padding: 18px;
-      text-decoration: none;
       box-shadow: var(--shadow);
-      transition: transform .3s var(--ease);
     }
-    .design-card:hover { transform: translateY(-4px); }
     .preview {
       border-radius: 16px;
       min-height: 230px;
@@ -454,15 +451,6 @@
       font-size: 11px;
       color: var(--ink-soft);
     }
-    .view-link {
-      display: inline-block;
-      margin-top: 16px;
-      font-size: 11px;
-      letter-spacing: .16em;
-      text-transform: uppercase;
-      color: var(--wine);
-    }
-
     .gallery {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -707,7 +695,7 @@
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       .reveal { animation: none; opacity: 1; transform: none; }
-      .btn:hover, .design-card:hover { transform: none; }
+      .btn:hover { transform: none; }
     }
   </style>
 </head>
@@ -818,70 +806,66 @@
           <p>Each website opens like a keepsake invitation, then guides guests through your celebrations, venues, countdown, and RSVP.</p>
         </div>
         <div class="design-grid">
-          <a class="design-card reveal" href="https://prasuk.praviinvite.online/cherished/" target="_blank" rel="noopener">
+          <article class="design-card reveal">
             <div class="preview cherished">
               <span class="label">Full celebration</span>
-              <div class="env"><span class="seal">PL</span></div>
+              <div class="env"><span class="seal"></span></div>
             </div>
             <div>
-              <h3>Cherished</h3>
+              <h3>Full celebration</h3>
               <p>A complete multi-day invitation, from Mehndi through the sacred pheras. Ideal when every ritual deserves its own page.</p>
               <div class="chips">
                 <span class="chip">Mehndi to Phere</span>
                 <span class="chip">3-day flow</span>
                 <span class="chip">RSVP</span>
               </div>
-              <span class="view-link">View live design</span>
             </div>
-          </a>
-          <a class="design-card reveal" href="https://prasuk.praviinvite.online/celebration/" target="_blank" rel="noopener">
+          </article>
+          <article class="design-card reveal">
             <div class="preview celebration">
               <span class="label">Ceremony edit</span>
-              <div class="env"><span class="seal">PL</span></div>
+              <div class="env"><span class="seal"></span></div>
             </div>
             <div>
-              <h3>Celebration</h3>
+              <h3>Ceremony invitation</h3>
               <p>Begins with blessings and carries guests through Haldi, Sangeet, Baraat, Reception, and Phere in one graceful sequence.</p>
               <div class="chips">
                 <span class="chip">Dev Darshan onward</span>
                 <span class="chip">Ritual-led</span>
                 <span class="chip">Maps</span>
               </div>
-              <span class="view-link">View live design</span>
             </div>
-          </a>
-          <a class="design-card reveal" href="https://prasuk.praviinvite.online/harmony/" target="_blank" rel="noopener">
+          </article>
+          <article class="design-card reveal">
             <div class="preview harmony">
               <span class="label">Two-day wedding</span>
-              <div class="env"><span class="seal">PL</span></div>
+              <div class="env"><span class="seal"></span></div>
             </div>
             <div>
-              <h3>Harmony</h3>
+              <h3>Two-day wedding</h3>
               <p>A refined invitation for Sangeet, Baraat, Reception, and Phere. Warm, musical, and easy for guests to follow.</p>
               <div class="chips">
                 <span class="chip">Sangeet to Phere</span>
                 <span class="chip">Countdown</span>
                 <span class="chip">RSVP</span>
               </div>
-              <span class="view-link">View live design</span>
             </div>
-          </a>
-          <a class="design-card reveal" href="https://prasuk.praviinvite.online/everafter/" target="_blank" rel="noopener">
+          </article>
+          <article class="design-card reveal">
             <div class="preview everafter">
               <span class="label">Wedding day</span>
-              <div class="env"><span class="seal">PL</span></div>
+              <div class="env"><span class="seal"></span></div>
             </div>
             <div>
-              <h3>Ever After</h3>
+              <h3>Wedding day</h3>
               <p>A shorter, elegant website for the wedding day itself, with Baraat, Reception, venues, and a kind RSVP.</p>
               <div class="chips">
                 <span class="chip">Baraat &amp; Reception</span>
                 <span class="chip">Minimal flow</span>
                 <span class="chip">Directions</span>
               </div>
-              <span class="view-link">View live design</span>
             </div>
-          </a>
+          </article>
         </div>
       </div>
     </section>
